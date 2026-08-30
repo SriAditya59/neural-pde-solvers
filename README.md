@@ -44,8 +44,4 @@ The datasets for all four problems are available on Kaggle:
 
 The complete write‑up with methodology, implementation details, and discussion of results can be found in **[report/report.pdf](report/report.pdf)**.
 
----
 
-## License
-
-This project is shared for academic evaluation. Please reach out if you'd like to reuse any part of the code.
